@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2021",
+    "lib": ["ES2021"],
+    "strict": true,
+    "rootDir": "./src",
+    "moduleResolution": "Node",
+    "declaration": false,
+    "emitDeclarationOnly": false,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*.ts"]
+}
