@@ -238,4 +238,4 @@ MIT License © 2026
 
 # ⭐ Support
 
-If you like this project, please give it a ⭐ on GitHub.
+If you like this project, please give it a ⭐ on [GitHub](https://github.com/kamal-singh045/chronoflex-formatter).
